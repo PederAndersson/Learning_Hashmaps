@@ -18,13 +18,14 @@ int f(int key) {
     // TODO: return ...
     return 0;
 }
-/*
-TODO (Steg 2): initiera map så att alla rutor är tomma
-(key=EMPTY_KEY)
-*/
+
 void init(HashMap* map) {
-    // TODO: map->size = 0; och sätt alla table[i].key = EMPTY_KEY
+    map->size = 0;
+    for (int i = 0; i < CAP; i++) {
+        map->table[i].key = EMPTY_KEY;
+    }
 }
+
 /*
 TODO (Steg 3): put(key,value)
 - insert om tomt
