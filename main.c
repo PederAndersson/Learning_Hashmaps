@@ -15,8 +15,9 @@ TODO (Steg 1): implementera så att den mappar key -> index
 0..CAP-1
 */
 int f(int key) {
-    // TODO: return ...
-    return 0;
+    if (key == EMPTY_KEY) {return -1;}
+    int hashIndex = key % CAP;
+    return hashIndex;
 }
 /*
 TODO (Steg 2): initiera map så att alla rutor är tomma
